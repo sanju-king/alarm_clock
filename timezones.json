@@ -1,0 +1,10 @@
+[
+  {"city": "New York",   "tz": "America/New_York"},
+  {"city": "London",     "tz": "Europe/London"},
+  {"city": "Dubai",      "tz": "Asia/Dubai"},
+  {"city": "Delhi",      "tz": "Asia/Kolkata"},
+  {"city": "Singapore",  "tz": "Asia/Singapore"},
+  {"city": "Tokyo",      "tz": "Asia/Tokyo"},
+  {"city": "Sydney",     "tz": "Australia/Sydney"},
+  {"city": "Los Angeles","tz": "America/Los_Angeles"}
+]
